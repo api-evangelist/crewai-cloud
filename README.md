@@ -66,34 +66,25 @@
 
 CrewAI Cloud (CrewAI AMP) is the managed Agent Management Platform for deploying, monitoring, scaling, and governing CrewAI multi-agent workflows in production. AMP exposes a per-crew REST API for kickoff, status, inputs, and human-in-the-loop resume operations, plus webhook streaming for task, step, and crew events. The platform ships in two deployment modes — AMP Cloud (managed, multi-tenant at app.crewai.com) and AMP Factory (self-hosted on AWS, Azure, or GCP) — and layers RBAC, SSO, secrets manager federation (AWS/Azure/GCP), agent and tool repositories, a marketplace, A2A communication, automations and triggers, traces with PII redaction, and observability exports on top of the open-source CrewAI framework.
 
-**Areas:** AI Agents · AI Agent Platform · Agent Orchestration · Multi-Agent Systems · Agent Management Platform · Managed Agents · Automation · Observability · Human-in-the-Loop · A2A
+**Areas:** AI Agents · AI Agent Platform · Agent Orchestration · Multi-Agent Systems · Agent Management Platform · Managed Agents · Automation · Observability · Human-in-the-loop · A2A
 
 ## CrewAI Cloud on APIs.io
 
 Everything profiled for CrewAI Cloud is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/crewai-cloud/](https://apis.io/providers/crewai-cloud/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (7)
 
 - [CrewAI AMP Webhook Streaming](https://apis.io/apis/crewai-cloud/crewai-amp-webhook-streaming/) — Outbound event streaming for AMP crew executions. When you kick off a crew you can supply three callback URLs — taskWebhookUrl (fired after each task…
 - [CrewAI Enterprise MCP Server](https://apis.io/apis/crewai-cloud/crewai-enterprise-mcp-server/) — Model Context Protocol server published by CrewAI Inc. that exposes AMP crew deployment operations and status tracking to MCP-compatible agents and IDEs.…
-- [CrewAI Cloud Inputs API](https://apis.io/apis/crewai-cloud/crewai-cloud-inputs-api/) — Discover the input parameters this crew accepts.
-- [CrewAI Cloud Kickoff API](https://apis.io/apis/crewai-cloud/crewai-cloud-kickoff-api/) — Launch a crew execution.
-- [CrewAI Cloud Resume API](https://apis.io/apis/crewai-cloud/crewai-cloud-resume-api/) — Deliver human-in-the-loop feedback on a paused task.
-- [CrewAI Cloud Status API](https://apis.io/apis/crewai-cloud/crewai-cloud-status-api/) — Inspect execution progress and retrieve results.
+- [CrewAI Cloud Blog Posts API](https://apis.io/apis/crewai-cloud/crewai-cloud-blog-posts-api/) — The Blog Posts API from CrewAI Cloud — 1 operation(s) for blog posts.
+- [CrewAI Cloud Case Studies API](https://apis.io/apis/crewai-cloud/crewai-cloud-case-studies-api/) — The Case Studies API from CrewAI Cloud — 1 operation(s) for case studies.
+- [CrewAI Cloud Events API](https://apis.io/apis/crewai-cloud/crewai-cloud-events-api/) — The Events API from CrewAI Cloud — 1 operation(s) for events.
+- [CrewAI Cloud Health API](https://apis.io/apis/crewai-cloud/crewai-cloud-health-api/) — The Health API from CrewAI Cloud — 1 operation(s) for health.
+- [CrewAI Cloud Webinars API](https://apis.io/apis/crewai-cloud/crewai-cloud-webinars-api/) — The Webinars API from CrewAI Cloud — 1 operation(s) for webinars.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### Arazzo workflows (5)
-
-Multi-step workflows that chain operations into a business task.
-
-- [CrewAI AMP Discover Inputs and Kick Off](https://apis.io/arazzos/crewai-cloud/crewai-cloud-discover-inputs-and-kickoff-workflow/)
-- [CrewAI AMP Full Run With Result](https://apis.io/arazzos/crewai-cloud/crewai-cloud-full-run-with-result-workflow/)
-- [CrewAI AMP Kick Off and Poll Until Complete](https://apis.io/arazzos/crewai-cloud/crewai-cloud-kickoff-and-poll-until-complete-workflow/)
-- [CrewAI AMP Kick Off With Human-in-the-Loop Review](https://apis.io/arazzos/crewai-cloud/crewai-cloud-kickoff-with-hitl-review-workflow/)
-- [CrewAI AMP Resume a Paused Execution](https://apis.io/arazzos/crewai-cloud/crewai-cloud-resume-paused-execution-workflow/)
 
 #### AsyncAPI (1)
 
@@ -119,7 +110,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Crewai Cloud Agentic Access](https://apis.io/agentic-access/crewai-cloud/crewai-cloud-agentic-access/)
+- [CrewAI Cloud Agentic Access](https://apis.io/agentic-access/crewai-cloud/crewai-cloud-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -133,7 +124,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Crewai Cloud Kickoff Structure](https://apis.io/json-structure/crewai-cloud/crewai-cloud-kickoff-structure/)
+- [CrewAI Cloud Kickoff Structure](https://apis.io/json-structure/crewai-cloud/crewai-cloud-kickoff-structure/)
 
 #### JSON-LD (1)
 
@@ -151,9 +142,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Crewai Cloud Kickoff Example](https://apis.io/examples/crewai-cloud/crewai-cloud-kickoff-example/)
-- [Crewai Cloud Resume Example](https://apis.io/examples/crewai-cloud/crewai-cloud-resume-example/)
-- [Crewai Cloud Status Example](https://apis.io/examples/crewai-cloud/crewai-cloud-status-example/)
+- [CrewAI Cloud Kickoff Example](https://apis.io/examples/crewai-cloud/crewai-cloud-kickoff-example/)
+- [CrewAI Cloud Resume Example](https://apis.io/examples/crewai-cloud/crewai-cloud-resume-example/)
+- [CrewAI Cloud Status Example](https://apis.io/examples/crewai-cloud/crewai-cloud-status-example/)
 
 #### Collections (6)
 
@@ -166,39 +157,56 @@ Postman and Open Collection request collections.
 - [CrewAI AMP REST Inputs Status API](https://apis.io/collections/crewai-cloud/open-crewai-cloud-status-api/)
 - [CrewAI AMP REST API](https://apis.io/collections/crewai-cloud/postman-crewai-amp-rest-api/)
 
-#### Governance rules (3)
+#### Overlays (5)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [CrewAI Cloud Blog Posts Api Phrasing Overlay](https://apis.io/overlays/crewai-cloud/crewai-cloud-blog-posts-api-phrasing-overlay/)
+- [CrewAI Cloud Case Studies Api Phrasing Overlay](https://apis.io/overlays/crewai-cloud/crewai-cloud-case-studies-api-phrasing-overlay/)
+- [CrewAI Cloud Events Api Phrasing Overlay](https://apis.io/overlays/crewai-cloud/crewai-cloud-events-api-phrasing-overlay/)
+- [CrewAI Cloud Health Api Phrasing Overlay](https://apis.io/overlays/crewai-cloud/crewai-cloud-health-api-phrasing-overlay/)
+- [CrewAI Cloud Webinars Api Phrasing Overlay](https://apis.io/overlays/crewai-cloud/crewai-cloud-webinars-api-phrasing-overlay/)
+
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [CrewAI Cloud — crewai amp rest api rules](https://apis.io/rules/crewai-cloud/crewai-amp-rest-api-rules/)
 - [CrewAI Cloud — asyncapi rules](https://apis.io/rules/crewai-cloud/crewai-cloud-asyncapi-spectral-rules/)
 - [CrewAI Cloud — jsonschema rules](https://apis.io/rules/crewai-cloud/crewai-cloud-jsonschema-spectral-rules/)
+- [CrewAI Cloud API Rules](https://apis.io/rules/crewai-cloud/crewai-cloud-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Crewai Cloud Authentication](https://apis.io/security/crewai-cloud/crewai-cloud-authentication/)
-- [Crewai Cloud Domain Security](https://apis.io/security/crewai-cloud/crewai-cloud-domain-security/)
-- [Crewai Cloud Vulnerability Disclosure](https://apis.io/security/crewai-cloud/crewai-cloud-vulnerability-disclosure/)
+- [CrewAI Cloud Authentication](https://apis.io/security/crewai-cloud/crewai-cloud-authentication/)
+- [CrewAI Cloud Domain Security](https://apis.io/security/crewai-cloud/crewai-cloud-domain-security/)
+- [CrewAI Cloud Vulnerability Disclosure](https://apis.io/security/crewai-cloud/crewai-cloud-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [CrewAI Cloud Scopes](https://apis.io/scopes/crewai-cloud/crewai-cloud-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Crewai Cloud Plans Pricing](https://apis.io/plans/crewai-cloud/crewai-cloud-plans-pricing/)
+- [CrewAI Cloud Plans Pricing](https://apis.io/plans/crewai-cloud/crewai-cloud-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Crewai Cloud Rate Limits](https://apis.io/rate-limits/crewai-cloud/crewai-cloud-rate-limits/)
+- [CrewAI Cloud Rate Limits](https://apis.io/rate-limits/crewai-cloud/crewai-cloud-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Crewai Cloud Finops](https://apis.io/finops/crewai-cloud/crewai-cloud-finops/)
+- [CrewAI Cloud Finops](https://apis.io/finops/crewai-cloud/crewai-cloud-finops/)
 
 ## Where to find this API
 
@@ -209,52 +217,58 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://docs.crewai.com/en/enterprise/guides/deploy-to-amp)
 - [API reference](https://docs.crewai.com/en/api-reference/introduction)
 - [Pricing](https://www.crewai.com/pricing)
+- [Sign up](https://login.crewai.com/sign-up?redirect_uri=https%3A%2F%2Fapp.crewai.com%2Fauth%2Fworkos%2Fcallback&authorization_session_id=01M99Z6MFVD83CSA235FWSC575)
 - [Changelog](https://docs.crewai.com/en/release-notes)
 - [Blog](https://blog.crewai.com)
-- [Trust centre](https://www.crewai.com/trust)
-- [Terms of service](https://www.crewai.com/legal/terms-of-use)
-- [Privacy policy](https://www.crewai.com/legal/privacy-notice)
+- [Security](https://github.com/crewAIInc/crewAI/blob/main/.github/security.md)
+- [Terms of service](https://crewai.com/terms-of-use)
+- [Privacy policy](https://crewai.com/privacy-policy)
 - [GitHub](https://github.com/crewAIInc)
 - [Status](https://status.crewai.com)
 
 ## API Evangelist rating
 
-**Kin Score 40.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.7 |
-| Contract quality | 56.0 |
+| Contract quality | 62.7 |
 | Contract governance | 13.6 |
-| Operational transparency | 28.9 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 42.4 |
-| Access clarity | 28.9 |
+| Access clarity | 36.2 |
 
-**Agent readiness 35.0** — agent-ready
+**Agent readiness 46.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | verified |
-| Auth Clarity | negotiable (partial credit) |
-| Idempotency | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | na |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
-| Dry Run Mode | — |
-| Delegated Identity | documented (partial credit) |
-| Protected Resource Metadata | — |
+| Dry Run Mode | na |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | quarter (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
