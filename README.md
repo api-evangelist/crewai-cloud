@@ -86,6 +86,16 @@ Everything profiled for CrewAI Cloud is published on APIs.io rather than in this
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Arazzo workflows (5)
+
+Multi-step workflows that chain operations into a business task.
+
+- [CrewAI AMP Discover Inputs and Kick Off](https://apis.io/arazzos/crewai-cloud/crewai-cloud-discover-inputs-and-kickoff-workflow/)
+- [CrewAI AMP Full Run With Result](https://apis.io/arazzos/crewai-cloud/crewai-cloud-full-run-with-result-workflow/)
+- [CrewAI AMP Kick Off and Poll Until Complete](https://apis.io/arazzos/crewai-cloud/crewai-cloud-kickoff-and-poll-until-complete-workflow/)
+- [CrewAI AMP Kick Off With Human-in-the-Loop Review](https://apis.io/arazzos/crewai-cloud/crewai-cloud-kickoff-with-hitl-review-workflow/)
+- [CrewAI AMP Resume a Paused Execution](https://apis.io/arazzos/crewai-cloud/crewai-cloud-resume-paused-execution-workflow/)
+
 #### AsyncAPI (1)
 
 Event-driven and webhook contracts.
